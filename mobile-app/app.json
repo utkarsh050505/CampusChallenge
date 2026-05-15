@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "CampusPulse",
+    "slug": "campuspulse-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#f6fffb"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.campuspulse.mobile"
+    },
+    "ios": {
+      "bundleIdentifier": "com.campuspulse.mobile"
+    }
+  }
+}
